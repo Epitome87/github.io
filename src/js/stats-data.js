@@ -2,20 +2,19 @@
 export const LEETCODE_SNAPSHOT = {
   "status": "success",
   "message": "retrieved",
-  "totalSolved": 1329,
+  "totalSolved": 1330,
   "totalQuestions": 4124,
-  "easySolved": 836,
+  "easySolved": 837,
   "totalEasy": 978,
   "mediumSolved": 478,
   "totalMedium": 2152,
   "hardSolved": 15,
   "totalHard": 994,
-  "acceptanceRate": 83.67,
-  "ranking": 13560,
+  "acceptanceRate": 83.68,
+  "ranking": 13532,
   "contributionPoints": 0,
   "reputation": 0,
   "submissionCalendar": {
-    "1764288000": 8,
     "1764374400": 1,
     "1764460800": 5,
     "1764547200": 2,
@@ -377,7 +376,9 @@ export const LEETCODE_SNAPSHOT = {
     "1795392000": 1,
     "1795478400": 2,
     "1795564800": 1,
-    "1795651200": 1
+    "1795651200": 1,
+    "1795737600": 1,
+    "1795824000": 1
   },
   "contestRating": 1826,
   "contestTopPercentage": 7.4,
@@ -1866,6 +1867,10 @@ export const GITHUB_LAST_SNAPSHOT = [
   },
   {
     "date": "2026-11-27",
+    "count": 2
+  },
+  {
+    "date": "2026-11-28",
     "count": 0
   }
 ];
@@ -1885,7 +1890,7 @@ export const GITHUB_SNAPSHOT = {
     "2023": 1454,
     "2024": 1184,
     "2025": 663,
-    "2026": 775
+    "2026": 777
   },
   "maxStreak": 1883,
   "contributions": [
@@ -3211,7 +3216,7 @@ export const GITHUB_SNAPSHOT = {
     },
     {
       "date": "2026-11-27",
-      "count": 0
+      "count": 2
     },
     {
       "date": "2026-11-28",
