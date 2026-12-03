@@ -10,12 +10,11 @@ export const LEETCODE_SNAPSHOT = {
   "totalMedium": 2155,
   "hardSolved": 15,
   "totalHard": 996,
-  "acceptanceRate": 83.67,
-  "ranking": 13509,
+  "acceptanceRate": 83.66,
+  "ranking": 13527,
   "contributionPoints": 0,
   "reputation": 0,
   "submissionCalendar": {
-    "1764720000": 8,
     "1764806400": 1,
     "1764892800": 3,
     "1764979200": 4,
@@ -378,7 +377,8 @@ export const LEETCODE_SNAPSHOT = {
     "1795910400": 1,
     "1795996800": 2,
     "1796083200": 1,
-    "1796169600": 1
+    "1796169600": 1,
+    "1796256000": 2
   },
   "contestRating": 1826,
   "contestTopPercentage": 7.4,
@@ -1859,6 +1859,10 @@ export const GITHUB_LAST_SNAPSHOT = [
   },
   {
     "date": "2026-12-02",
+    "count": 2
+  },
+  {
+    "date": "2026-12-03",
     "count": 0
   }
 ];
@@ -1878,7 +1882,7 @@ export const GITHUB_SNAPSHOT = {
     "2023": 1454,
     "2024": 1184,
     "2025": 663,
-    "2026": 784
+    "2026": 786
   },
   "maxStreak": 1883,
   "contributions": [
@@ -3224,7 +3228,7 @@ export const GITHUB_SNAPSHOT = {
     },
     {
       "date": "2026-12-02",
-      "count": 0
+      "count": 2
     },
     {
       "date": "2026-12-03",
