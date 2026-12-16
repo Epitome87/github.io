@@ -11,7 +11,7 @@ export const LEETCODE_SNAPSHOT = {
   "hardSolved": 15,
   "totalHard": 1001,
   "acceptanceRate": 83.71,
-  "ranking": 13687,
+  "ranking": 13695,
   "contributionPoints": 0,
   "reputation": 0,
   "submissionCalendar": {
@@ -1859,7 +1859,7 @@ export const GITHUB_LAST_SNAPSHOT = [
   },
   {
     "date": "2026-12-16",
-    "count": 0
+    "count": 1
   }
 ];
 
@@ -1878,7 +1878,7 @@ export const GITHUB_SNAPSHOT = {
     "2023": 1454,
     "2024": 1184,
     "2025": 663,
-    "2026": 812
+    "2026": 813
   },
   "maxStreak": 1883,
   "contributions": [
@@ -3280,7 +3280,7 @@ export const GITHUB_SNAPSHOT = {
     },
     {
       "date": "2026-12-16",
-      "count": 0
+      "count": 1
     },
     {
       "date": "2026-12-17",
